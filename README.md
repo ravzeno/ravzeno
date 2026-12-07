@@ -1,3 +1,5 @@
+![RY monogram and a row-mapping illustration](./assets/profile-strip.svg)
+
 # Ratikorn Yoochum
 
 **Full-stack developer at Rider Insurance Broker**
@@ -11,6 +13,18 @@ I build insurance purchase flows and tools for issuing policies, mostly with Jav
 A Java 21 library that maps XLSX columns to annotated models and streams rows using Apache POI. When an import fails validation, it can produce a copy of the uploaded workbook with the invalid cells highlighted and annotated.
 
 [Import validation](https://github.com/ravzeno/excel-library#import-validation) · [Spring Boot example](https://github.com/ravzeno/excel-library#spring-boot-integration)
+
+```mermaid
+flowchart TD
+  A["Upload XLSX"] --> B["Validate headers and rows"]
+  B --> C["Return valid Java rows"]
+  B -->|If cells fail validation| D["Create a marked workbook"]
+
+  classDef valid fill:#DFF7EC,stroke:#2B7A5C,color:#123B2B;
+  classDef errors fill:#FFF1DC,stroke:#A96B25,color:#58330F;
+  class C valid;
+  class D errors;
+```
 
 ### [User Service](https://github.com/ravzeno/user-service) / [User Desk](https://github.com/ravzeno/user-desk)
 
