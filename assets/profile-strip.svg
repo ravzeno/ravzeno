@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="132" viewBox="0 0 1080 132">
+<title>RY profile strip</title>
+<rect width="1080" height="132" fill="#F6F6F3"/>
+<path d="M24 107H1056" stroke="#CECECA" stroke-width="1"/>
+<path fill="none" stroke="#161616" stroke-width="4" stroke-linecap="square" stroke-linejoin="round" d="M43 78V37H62Q75 37 75 49T63 61H43M59 61L76 78M87 37L104 59 120 37M104 59V78"/>
+<path d="M145 37v41" stroke="#CECECA"/>
+<path d="M166 48h150m-150 11h114m-114 11h70" stroke="#A1A19D" stroke-width="2"/>
+<g fill="none" stroke="#8B8B87" stroke-width="1.4">
+<rect x="696" y="38" width="78" height="54" rx="3"/>
+<path d="M696 56h78m-78 18h78m-52-36v54m26-54v54M784 47h28l31 18h29m-88 0h88m-88 18h28l31-18"/>
+<rect x="883" y="46" width="84" height="38" rx="3"/>
+<path d="M898 60h54m-54 10h36m43 0h37"/>
+</g>
+<circle cx="1019" cy="70" r="5" fill="#14804A"/>
+</svg>
