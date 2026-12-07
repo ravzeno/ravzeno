@@ -16,9 +16,9 @@ A Java 21 library that maps XLSX columns to annotated models and streams rows us
 
 ```mermaid
 flowchart TD
-  A["Upload XLSX"] --> B["Validate headers and rows"]
-  B --> C["Return valid Java rows"]
-  B -->|If cells fail validation| D["Create a marked workbook"]
+  A["XLSX upload"] --> B["Validate data"]
+  B --> C["Valid Java rows"]
+  B --> D["Marked errors"]
 
   classDef valid fill:#DFF7EC,stroke:#2B7A5C,color:#123B2B;
   classDef errors fill:#FFF1DC,stroke:#A96B25,color:#58330F;
